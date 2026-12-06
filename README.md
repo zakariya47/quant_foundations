@@ -1,5 +1,7 @@
-# Maths_Mastery #
-*Learning Math from Pre-Algebra to University Level.*
+# Quant_Foundations #
+*Building from zero to ISI M.Stat → MIT PhD → Quant*
+
+This repo is the public proof-of-work vault. One log per study day.
 
 ## Phase 1: Pre-Algebra (Nov-Dec 2026)
 - [] Khan Academy US Pre-Algebra.
