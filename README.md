@@ -1,5 +1,5 @@
 # Quant_Foundations #
-*Building from zero to ISI M.Stat → MIT PhD → Quant*
+*Building from zero to ISI M.Stat → Quant*
 
 This repo is the public proof-of-work vault. One log per study day.
 
